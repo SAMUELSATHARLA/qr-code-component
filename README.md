@@ -18,50 +18,54 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ## Overview
 
-This project is about scanning the QR code displayed on the webpage which redirects you to the Frontend Mentor Website.
-Here you can scan the QR Code to get redirected to the Frontend Mentor Challenges. 
+This project is about scanning the QR code displayed on the webpage which redirects you to the Frontend Mentor Website. 
 
 ### Screenshot
 
-![qrcode](image.png)
+![qr-code-component](image-1.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [GitHub Repository](https://github.com/SAMUELSATHARLA/qr-code-component)
+- Live Site URL: [QR Code Component](https://samuelsatharla.github.io/qr-code-component)
 
 ## My process
+
+- I started with the project template provided by frontend mentor. 
+- I checked the design first and planned how to do it.
+- Initially built the HTML. 
+- After building the HTML, I started designing the webpage. 
+- I used flexbox to organize contents inside the card component. 
+- Finally I used the shadows to enhance the component.
 
 ### Built with
 
 - Semantic HTML5 markup
 - CSS custom properties
 - Flexbox
-- Responsive
 
 ### What I learned
-
+ 
+- Flexbox: to organize contents inside a container
+- Footer tag: using <Footer> tag for footer section instead of <div>
+- Learnt that <meta charset="UTF-8"> is used for character encoding
+- <meta name="viewport" content="width=device-width, initial-scale=1.0">: Learnt that "width=device-width" is used to make the layout match the device screen width, whereas initial-scale=1.0 sets the initial zoom level to 100%
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
-
+- I want to improve the layout more in the future.
+- I want to add interactivity(JavaScript).
+- Introduce Animation.
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
-
+- [Useful for learning Flexbox in 5-8min](https://www.youtube.com/watch?v=phWxA89Dy94) - This helped me for learning Flexbox Concept.
 
 ### AI Collaboration
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
-
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
-
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+- I used an AI tool called ChatGPT to handle the things which I struggle, also for the requirements. 
+- I used AI not to copy-paste code but to understand which concept I was weak. 
+- For example, I struggled a lot initially in organizing contents in the card component or container, I tried with assigining heights and widths but nothing worked. So after struggling for a long time,  I asked ChatGPT why I am unable to organize content in a container and it replied with Flexbox and I watched Flexbox video for 5 minutes and then implemented it.
 
 ## Author
 
@@ -69,6 +73,6 @@ Describe how you used AI tools (if any) during this project. This helps demonstr
 
 ## Acknowledgments
 
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
+I thank Youtube Channel (Slaying the Dragon) for explaining the Flexbox so easy and in short time.
 
 
