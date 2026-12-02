@@ -22,7 +22,7 @@ This project is about scanning the QR code displayed on the webpage which redire
 
 ### Screenshot
 
-![qr-code-component-image](image.png)
+![qr-code-component-image](screenshot.png)
 
 ### Links
 
